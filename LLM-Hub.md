@@ -1,4 +1,7 @@
-![Main logo is a circular logo with California, and San Diego highlighted in the center. This is surrounded by different microbes.](https://github.com/user-attachments/assets/92b19e2e-0951-4636-a67e-ae7d9c05f9a4)
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/92b19e2e-0951-4636-a67e-ae7d9c05f9a4" alt="Main logo is a circular logo with California, and San Diego highlighted in the center. This is surrounded by different microbes." />
+</div>
 
 The LLM hub is a collection of Large Language Models like ChatGPT with varying levels of security, so you can ask questions and query sensitive data that you typically can't safely ask ChatGPT.
 
