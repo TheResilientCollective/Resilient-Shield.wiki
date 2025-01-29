@@ -48,3 +48,7 @@ def askOllama(userPrompt):
     
 askOllama("why is the sky blue")
 ```
+
+If you're using someone else's service, the process will be slightly different for each service, but it might look something like the following:
+
+<img width="697" alt="image" src="https://github.com/user-attachments/assets/f794a58b-0be1-47f5-a423-255b61085733" />
