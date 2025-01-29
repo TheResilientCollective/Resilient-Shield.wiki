@@ -47,7 +47,11 @@ If you want to experiment with different models and compare the results (to see 
 
 Some models are hosted by the [[San Diego Super Computing Center]] and some are hosted by various companies in the cloud. The company controlled models may be collecting data on your conversations and *should not be used for sensitive data*. These models are all marked `NOT SECURE`.
 
-Models that are marked `SAFE FOR SENSITIVE DATA` (or `SECURE`) are hosted by the [[San Diego Super Computing Center]] and can be used for sensitive data. This means you can enter HIPPA protected data, other PII data, data that might be protected by an NDA or other agreement. We control access to the data in the San Diego Super Computing Center and are *not* collecting information about your conversations. You are the only one who sees your conversations. 
+Models that are marked `SAFE FOR SENSITIVE DATA` (or `SECURE`) are hosted by the [[San Diego Super Computing Center]] and can be used for sensitive data. This means you can enter PII data, data that might be protected by an NDA, and other sensitive data. We control access to the data in the San Diego Super Computing Center and are *not* collecting information about your conversations.
+
+*At the present, we are not ready for HIPPA data*
+
+
 
 
 ## Connecting data
